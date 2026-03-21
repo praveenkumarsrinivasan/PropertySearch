@@ -2,11 +2,13 @@
 """Fetch missing property prices from homes.co.nz and update the CSV."""
 
 import csv
+import os
 import re
 import time
 import requests
 
-CSV_FILE = "saved_properties.csv"
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CSV_FILE = os.path.join(ROOT_DIR, "data", "saved_properties.csv")
 HEADERS = {
     "Origin": "https://homes.co.nz",
     "Referer": "https://homes.co.nz/",

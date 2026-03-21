@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Search - Navigation Map</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        h1 { color: #333; }
+        .route-btn {
+            display: inline-block; padding: 14px 28px; margin: 8px 4px;
+            background: #1a73e8; color: white; text-decoration: none;
+            border-radius: 8px; font-size: 16px; font-weight: 600;
+        }
+        .route-btn:hover { background: #1557b0; }
+        .summary { background: white; padding: 16px 24px; border-radius: 8px; margin: 16px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        th { background: #1a73e8; color: white; padding: 12px; text-align: left; }
+        td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+        tr:hover { background: #f8f9fa; }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Property Search - Navigation Map</h1>
+
+    <div class="summary">
+        <strong>28 properties</strong> across
+        <span style="color:#2196F3;font-weight:bold">St Heliers</span> (21), <span style="color:#4CAF50;font-weight:bold">Mission Bay</span> (3), <span style="color:#FF9800;font-weight:bold">Orakei</span> (4)
+    </div>
+
+    <div style="margin: 20px 0;">
+    <a href="https://www.google.com/maps/dir/?api=1&origin=1%2F28%20Long%20Drive%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand&destination=61a%20Atkin%20Avenue%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand&travelmode=driving&waypoints=1%2F366%20Kohimarama%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C1%2F4%20Glen%20Atkinson%20Street%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C42%20Rarangi%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C13%20Yattendon%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C91B%20%26%2093A%20Edmund%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C98B%20St%20Heliers%20Bay%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C8%2F805%20Riddell%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C2%2F42%20Ashby%20Avenue%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C1%2F24%20Auckland%20Road%2C%20Saint%20Heliers%7C5%2F1%20Cliff%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C50A%20Towai%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C78A%20Ashby%20Avenue%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C2%2F38a%20Rarangi%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C22C%20Challenger%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C89A%20Edmund%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C99A%20Edmund%20Street%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C2%2F19%20Polygon%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C8D%20Sayegh%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C1%2F805%20Riddell%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C5%2F45%20Paunui%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand%7C36%20Thatcher%20Street%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand" target="_blank" class="route-btn">&#128663; Route 1 (Properties 1-23)</a>
+    <a href="https://www.google.com/maps/dir/?api=1&origin=1B%20Colenso%20Place%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand&destination=158A%20Paritai%20Drive%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand&travelmode=driving&waypoints=72A%20Rukutai%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand%7C31D%20Ngake%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand%7C44%20Rukutai%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand" target="_blank" class="route-btn">&#128663; Route 2 (Properties 24-28)</a>
+    </div>
+
+    <table>
+        <thead>
+            <tr><th>#</th><th>Suburb</th><th>Address</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>1</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1/28%20Long%20Drive%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">1/28 Long Drive, Saint Heliers</a></td>
+            <td>$1,580,000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1/366%20Kohimarama%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">1/366 Kohimarama Road, St Heliers</a></td>
+            <td>$1.86M</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1/4%20Glen%20Atkinson%20Street%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">1/4 Glen Atkinson Street, St Heliers</a></td>
+            <td>$1.19M</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=42%20Rarangi%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">42 Rarangi Road, St Heliers</a></td>
+            <td>$1.56M</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=13%20Yattendon%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">13 Yattendon Road, Saint Heliers</a></td>
+            <td>$1.58M</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=91B%20%26%2093A%20Edmund%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">91B & 93A Edmund Street, Saint Heliers</a></td>
+            <td>$1,475,000</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=98B%20St%20Heliers%20Bay%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">98B St Heliers Bay Road, Saint Heliers</a></td>
+            <td>$1,890,000</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=8/805%20Riddell%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">8/805 Riddell Road, Saint Heliers</a></td>
+            <td>$1,345,000</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=2/42%20Ashby%20Avenue%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">2/42 Ashby Avenue, St Heliers</a></td>
+            <td>$1.39M</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1/24%20Auckland%20Road%2C%20Saint%20Heliers" target="_blank">1/24 Auckland Road, Saint Heliers</a></td>
+            <td>$1,695,000</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=5/1%20Cliff%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">5/1 Cliff Road, St Heliers</a></td>
+            <td>$1.31M</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=50A%20Towai%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">50A Towai Street, Saint Heliers</a></td>
+            <td>$1,675,000</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=78A%20Ashby%20Avenue%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">78A Ashby Avenue, Saint Heliers</a></td>
+            <td>$949,000</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=2/38a%20Rarangi%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">2/38a Rarangi Road, St Heliers</a></td>
+            <td>$1,445,999</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=22C%20Challenger%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">22C Challenger Street, Saint Heliers</a></td>
+            <td>$1,770,000</td>
+        </tr>
+        <tr>
+            <td>16</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=89A%20Edmund%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">89A Edmund Street, Saint Heliers</a></td>
+            <td>$1.38M</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=99A%20Edmund%20Street%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">99A Edmund Street, St Heliers</a></td>
+            <td>$1.54M</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=2/19%20Polygon%20Road%2C%20St%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">2/19 Polygon Road, St Heliers</a></td>
+            <td>$985K</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=8D%20Sayegh%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">8D Sayegh Street, Saint Heliers</a></td>
+            <td>Negotiation</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1/805%20Riddell%20Road%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">1/805 Riddell Road, Saint Heliers</a></td>
+            <td>$1,345,000</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td><span style="color:#2196F3;font-weight:bold">St Heliers</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=5/45%20Paunui%20Street%2C%20Saint%20Heliers%2C%20Auckland%2C%20New%20Zealand" target="_blank">5/45 Paunui Street, Saint Heliers</a></td>
+            <td>$1,990,000</td>
+        </tr>
+        <tr>
+            <td>22</td>
+            <td><span style="color:#4CAF50;font-weight:bold">Mission Bay</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=36%20Thatcher%20Street%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand" target="_blank">Lot 2/36 Thatcher Street, Mission Bay</a></td>
+            <td>$1.51M</td>
+        </tr>
+        <tr>
+            <td>23</td>
+            <td><span style="color:#4CAF50;font-weight:bold">Mission Bay</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=61a%20Atkin%20Avenue%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand" target="_blank">61a Atkin Avenue, Mission Bay</a></td>
+            <td>$1,990,000</td>
+        </tr>
+        <tr>
+            <td>24</td>
+            <td><span style="color:#4CAF50;font-weight:bold">Mission Bay</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=1B%20Colenso%20Place%2C%20Mission%20Bay%2C%20Auckland%2C%20New%20Zealand" target="_blank">1B Colenso Place, Mission Bay</a></td>
+            <td>$1,600,000</td>
+        </tr>
+        <tr>
+            <td>25</td>
+            <td><span style="color:#FF9800;font-weight:bold">Orakei</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=72A%20Rukutai%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand" target="_blank">72A Rukutai Street, Orakei</a></td>
+            <td>$1,600,000</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td><span style="color:#FF9800;font-weight:bold">Orakei</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=31D%20Ngake%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand" target="_blank">31D Ngake Street, Orakei</a></td>
+            <td>$1,699,000</td>
+        </tr>
+        <tr>
+            <td>27</td>
+            <td><span style="color:#FF9800;font-weight:bold">Orakei</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=44%20Rukutai%20Street%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand" target="_blank">44 Rukutai Street, Orakei (Withdrawn)</a></td>
+            <td>$1.35M</td>
+        </tr>
+        <tr>
+            <td>28</td>
+            <td><span style="color:#FF9800;font-weight:bold">Orakei</span></td>
+            <td><a href="https://www.google.com/maps/search/?api=1&query=158A%20Paritai%20Drive%2C%20Orakei%2C%20Auckland%2C%20New%20Zealand" target="_blank">158A Paritai Drive, Orakei</a></td>
+            <td>$1.91M</td>
+        </tr>
+        </tbody>
+    </table>
+</body>
+</html>

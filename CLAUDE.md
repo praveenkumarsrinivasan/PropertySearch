@@ -4,8 +4,10 @@
 Property listing tracker for Auckland suburbs (St Heliers, Mission Bay, Orakei). Maintains a CSV of saved properties and fetches missing price estimates from homes.co.nz.
 
 ## Structure
-- `saved_properties.csv` — Source of truth for all tracked properties
-- `update_prices.py` — Fetches homes.co.nz estimates for properties without a numeric listed price
+- `data/saved_properties.csv` — Source of truth for all tracked properties
+- `scripts/update_prices.py` — Fetches homes.co.nz estimates for properties without a numeric listed price
+- `scripts/generate_map.py` — Generates `docs/index.html` with Google Maps driving routes for all properties
+- `docs/index.html` — Generated GitHub Pages site (not manually edited)
 - Obsidian vault copy at `~/Documents/Notes/pks/Resources/Saved Properties.md` — keep in sync with CSV
 
 ## homes.co.nz API
@@ -18,3 +20,4 @@ Property listing tracker for Auckland suburbs (St Heliers, Mission Bay, Orakei).
 - When updating prices, preserve the original sale method (e.g. `Auction (Homes Estimate $1.86M)`)
 - After updating the CSV, also update the Obsidian vault markdown file
 - CSV uses quoted fields (`csv.QUOTE_ALL`)
+- Scripts use `ROOT_DIR` relative paths so they work from any working directory
